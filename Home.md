@@ -7,10 +7,12 @@ Central to advancing Open Access, Open Data, and Open Education is the belief th
 
 ## What does this wiki contain? 
 
-### Planning an Inclusive Conference
+While we've compiled our learnings from the last three years into this guide, we understand that there is always room for improvement.  We hope to receive community feedback on the report, and welcome the community and members of the public to make contributions directly to this wiki. Instructions on how to make contributions can be found below.  The wiki contains two key sections: 
+
+### (A) Planning an Inclusive Conference
 We outline practices we have incorporated into our conference planning so far, as well as areas that require more attention. 
 
-### Conference Checklist
+### (B) Conference Checklist
 Drawing both from our own practices and public resources on inclusive and accessible event planning, we have created a standard checklist of actions conference organizers can take when planning events, workshops, and conferences. 
 
-### Contribute to the wiki! 
+## Contribute to the wiki! 
