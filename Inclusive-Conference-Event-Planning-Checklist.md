@@ -17,7 +17,7 @@
 ## Choosing a Date
 - [ ] Conference date(s) does not fall on a religious holiday
 
-##Event Venue
+## Event Venue
 - [ ] Venue has elevator access, accessible entrances, ramps, and clear, legible signs. For a full list of building requirements, please refer to: http://www.americanbar.org/content/dam/aba/administrative/mental_physical_disability/Accessible_Meetings_Toolkit.authcheckdam.pdf  
 - [ ] Venue has gender neutral washrooms or is open to designating specific washrooms as gender neutral
 Venue A/V has sound system with microphone & speakers set-up (ideally, wireless microphones) 
