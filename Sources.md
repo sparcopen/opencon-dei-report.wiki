@@ -9,10 +9,10 @@
 - [Inclusive and Accessible Event Planning](https://www.trentu.ca/studentaffairs/resources/documents/InclusiveEventPlanning.pdf), Trent University
 
 ### Additional Resources 
-[CART: Communication Access Realtime Translation](http://www.chs.ca/services/speech-text-transcription-cart-communication-access-realtime-translation)
+- [CART: Communication Access Realtime Translation](http://www.chs.ca/services/speech-text-transcription-cart-communication-access-realtime-translation)
  
-[Translating Conference Materials - Toolkit & Recommendations](https://go-dh.github.io/translation-toolkit/conferences/)
+- [Translating Conference Materials - Toolkit & Recommendations](https://go-dh.github.io/translation-toolkit/conferences/)
  
-[The A11Y Project - A community-driven effort to make web accessibility easier.](http://a11yproject.com/) 
+- [The A11Y Project - A community-driven effort to make web accessibility easier.](http://a11yproject.com/) 
  
-[How to Make Presentations Accessible to All, W3C Web Accessibility Initiative](https://www.w3.org/WAI/training/accessible)   
+- [How to Make Presentations Accessible to All, W3C Web Accessibility Initiative](https://www.w3.org/WAI/training/accessible)   
