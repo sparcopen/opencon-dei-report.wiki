@@ -7,16 +7,18 @@ When registering for the conference, participants are asked to submit any inform
 We would recommend ordering more vegetarian/vegan options than required, as they can be eaten by most participants and can help ensure you don’t run out of meal options for participants with many dietary restrictions.
 
 Clearly label foods.  Make sure that there is easy access to drinking water throughout the day in the venue.  
-Alcohol-Free Events
+
+## Alcohol-Free Events
 Most of the OpenCon nighttime social events include alcohol consumption. As we learned during the conference itself, some participants may not be able to sit a table where someone is consuming alcohol, for religious or personal reasons. In future years, we will ensure there are spaces at receptions where alcohol is not being consumed. We will also explore the option of incorporating alcohol-free night time events into the evening program. 
 
 ## Creating an Infant/Parent-Friendly Space
 In order to create a space that’s inclusive of participants who are parents bringing along small children to the conference, certain additions to the maternity room can be made. Suggestions taken from this article on child friendly conferences might include: 
-List of local children’s resources
-Explicitly allowing children in sessions
-Providing childcare, or listing local childcare providers/options
-Offering child care scholarships
-Making the agenda public as early as possible so parents can plan accordingly
+- List of local children’s resources
+- Explicitly allowing children in sessions
+- Providing childcare, or listing local childcare providers/options
+- Offering child care scholarships
+- Making the agenda public as early as possible so parents can plan accordingly
+
 These are not currently measures we put in place at OpenCon, but is something we’ll consider doing moving forward. We are sensitive that people have these needs, and are willing to help provide support within our means. 
 
 ## Transit 
