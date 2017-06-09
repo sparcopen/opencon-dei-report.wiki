@@ -1,5 +1,6 @@
-### Are you making space for conversations about equity and inclusion to occur?
-### Are you including programming that explicitly addresses diversity in your community, discipline, or issue area? 
+## Ask yourself:
+- Are you making space for conversations about equity and inclusion to occur?
+- Are you including programming that explicitly addresses diversity in your community, discipline, or issue area? 
 *****
 ## Pre-conference Webcast
 In 2016, we introduced a webcast on diversity, equity, and inclusion as a required part of pre-conference preparation for all global meeting attendees. The 1-hour webcast provided OpenCon community members with an introduction to equity, diversity, and inclusion as it applies to the open research & education space. We chose to include multiple speakers, rather than just one presenter, acknowledging that discussions of diversity must be intersectional* in nature. The speakers reflected the diversity of identities and topics covered, across: ability, gender identity, sexuality, race and ethnic background.  
