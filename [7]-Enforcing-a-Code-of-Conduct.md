@@ -97,9 +97,9 @@ We all stand on the shoulders of giants across many open source communities. We�
 - The [Conference Code of Conduct](http://confcodeofconduct.com/) served as a starting point for the “At Events” section.
 - The following are notable contributors to the TODO code of conduct
   * [Django](https://www.djangoproject.com/conduct/reporting/)
-  * Python
-  * Ubuntu
-  * Contributor Covenant
-  * Geek Feminism
-  * Citizen Code of Conduct
+  * [Python](https://www.python.org/community/diversity/)
+  * [Ubuntu](https://www.ubuntu.com/about/about-ubuntu/conduct)
+  * [Contributor Covenant](http://contributor-covenant.org/)
+  * [Geek Feminism](https://geekfeminism.org/about/code-of-conduct/)
+  * [Citizen Code of Conduct](http://citizencodeofconduct.org/)
 - Members of the OpenCon community for their considered feedback.
