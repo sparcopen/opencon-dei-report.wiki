@@ -1,7 +1,8 @@
-### Who is planning the meeting?
-### Who is coming to the meeting?
-### Are you minimizing barriers to attend? 
-### Whose voices get heard–which perspectives are most visible? 
+### Ask yourself: 
+- Who is planning the meeting?
+- Who is coming to the meeting?
+- Are you minimizing barriers to attend? 
+- Whose voices get heard; which perspectives are most visible? 
 *****
 ## Organizing Committee
 We strongly encourage conference organizers to utilize a representative organizing committee in planning a meeting. This group will help ensure a conference that better reflects the community it serves, rather than the particular interests of an individual or particular organization.
