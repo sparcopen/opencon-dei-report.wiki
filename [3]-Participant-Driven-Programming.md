@@ -1,5 +1,6 @@
-### Do participants get a say in what the conference looks like?
-### Are the needs, interests, and work of attendees included in the agenda?
+### Ask yourself
+- Do participants get a say in what the conference looks like?
+- Are the needs, interests, and work of attendees included in the agenda?
 ****
 To make sure we are listening to a diversity of perspectives, much of OpenCon’s programming is driven by - and centred around - highlighting the needs, interests, and work of attendees. 
 
