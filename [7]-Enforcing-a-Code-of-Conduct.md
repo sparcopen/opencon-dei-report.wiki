@@ -3,6 +3,8 @@
 ### Is the code of conduct strictly enforced?
 ### Is it easy for participants to report violations?
 
+*****
+
 This code of conduct outlines our expectations for participants within the OpenCon community, both online and in-person, as well as steps to reporting unacceptable behavior. We are committed to providing a welcoming and inspiring community for all and expect our code of conduct to be honored. Anyone who violates this code of conduct may be asked to leave the community.
 
 ## What should it include? 
