@@ -21,3 +21,6 @@ Some faiths require prayer at different points of the day. To accommodate this, 
 
 ## Quiet Room 
 Ensure that a room is also made available where anyone who needs a quiet space away from the main conference can retreat. 
+
+## Maternity Room 
+Some conference attendees may be nursing mothers. Participants should be told in advance that a room will be made available where mothers could nurse or pump in private, if desired. Also be sure to specify whether a power outlet is available. 
