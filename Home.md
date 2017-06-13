@@ -26,8 +26,6 @@ Central to advancing Open Access, Open Education, and Open Data is the belief th
 
 ## What does this wiki contain? 
 
-While we've compiled our learnings from the last three years into this guide, we understand that there is always room for improvement.  We hope to receive community feedback on the report, and welcome the community and members of the public to make contributions directly to this wiki. Instructions on how to make contributions can be found below.  The wiki contains two key sections: 
-
 ### (A) Planning an Inclusive Conference
 We outline practices we have incorporated into our conference planning so far, as well as areas that require more attention. 
 
@@ -35,3 +33,5 @@ We outline practices we have incorporated into our conference planning so far, a
 Drawing both from our own practices and public resources on inclusive and accessible event planning, we have created a standard checklist of actions conference organizers can take when planning events, workshops, and conferences. 
 
 ## Contribute to the wiki! 
+While we've compiled our learnings from the last three years into this guide, we understand that there is always room for improvement. We hope to receive community feedback on the report, and welcome the community and members of the public to make contributions directly to the wiki or provide more general feedback – publicly via Github, or by emailing us.  Instructions on how to contribute can be found [here](https://github.com/sparcopen/opencon-dei-report/wiki/%5B-Contribute-%5D).
+
