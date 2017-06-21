@@ -5,7 +5,7 @@
 
 *****
 
-The code of conduct outlines our expectations for participants within the OpenCon community, both online and in-person, as well as steps for reporting unacceptable behavior. We are committed to providing a welcoming and inspiring community for all and expect our code of conduct to be honored. Anyone who violates this code of conduct may be asked to leave the community. All participants are required to confirm the Code of Conduct when registering for the conference, whether attending in person or online. 
+The code of conduct outlines our expectations for participants within the OpenCon community, both online and in-person, as well as steps for reporting unacceptable behavior. We are committed to providing a welcoming and inspiring community for all and expect our code of conduct to be honored. Anyone who violates this code of conduct may be asked to leave the community. All participants are required to review the Code of Conduct when registering for the conference, whether attending in person or online. 
  
 ## What should it include? 
 The code of conduct communicates that harassment is not tolerated in the community, and lists types and examples of harassment (e.g. discrimination on the basis of identity and background, sexual harassment, intimidation, etc.) Sections of the OpenCon 2016 Code of Conduct included: 
