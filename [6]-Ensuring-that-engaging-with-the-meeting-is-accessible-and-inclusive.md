@@ -4,7 +4,7 @@
 - Can the participants engage in the conference remotely or online? 
 *****
 ## Q&A Facilitation
-We require that whoever is facilitating the Q&A be cognizant of who is requesting to ask questions. We believe the voices represented in the Q&A discussion should reflect the diversity of the participants, and trying to achieve this means active intervention from facilitators and moderators. Facilitators prioritize questions from underrepresented groups (women, people of colour, people from outside the global north) and those who haven’t yet have a chance to speak. We actively discuss and coordinate this approach with moderators in advance.
+We require that whoever is facilitating the Q&A be cognizant of who is requesting to ask questions. We believe the voices represented in the Q&A discussion should reflect the diversity of the participants, and trying to achieve this means active intervention from facilitators and moderators. Facilitators prioritize questions from those who haven’t yet had a chance to speak, and those from underrepresented groups (women, people of colour, people from outside the global north). We actively discuss and coordinate this approach with moderators in advance.
  
 For this reason, we would **strongly recommend** that conference organizers use wireless microphones (or another method that allows the moderator to decide who asks the next question) if at all possible, rather than placing microphones at the front of the room. Using a first come-first serve basis for asking question privileges the most confident voices in the room, and important reactions often come from those who might take a few moments to collect their thoughts or find their voice.
 
