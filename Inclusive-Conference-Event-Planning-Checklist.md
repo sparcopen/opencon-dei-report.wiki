@@ -73,6 +73,7 @@
 - [ ] Participants are asked to communicate their preferred pronoun (he, she, they, etc.) on their conference badge; consider using pronoun ribbons http://pronounribbons.org  
 - [ ] Adequate breaks are provided throughout the day to accommodate those with health needs
 - [ ] Have essential supplies on hand, including over-the-counter medicine (aspirin, ibuprofen, etc.), first aid supplies, feminine hygiene products, and food 
+- [ ] Include a land acknowledgement during the opening, when appropriate. 
  
 ## Conference Social Events 
 - [ ] Ensure there is a designated conference organizer present at all social events to report code of conduct violations to, and that this organizer is easily visible and accessible
